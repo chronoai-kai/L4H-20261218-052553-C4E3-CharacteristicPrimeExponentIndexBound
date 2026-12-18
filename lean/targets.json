@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261218-052553-C4E3-CharacteristicPrimeExponentIndexBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c627851dfc84cd272583a137dce2b9550a7a6822d3f7747a72e5cfd32078bb71",
+      "source": {
+        "revision": "52301d20f2f5f24aaca40095e6af9cb12af6a635",
+        "path": "README.md",
+        "sha256": "d88e5c5b032d15d76265ab16cb8bfe07e9cf97aa1447b3171998d253d4d6c8e5",
+        "authors": [
+          "E. I. Khukhro"
+        ],
+        "locator": "ConjectureBench, kourovka-main-17-118, statement.text, lines 1 to 3 before the signature",
+        "prior_credit": "E. I. Khukhro posed Problem 17.118 in the Kourovka Notebook. The catalog entry is provided by Bespoke Labs."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each prime $p$, is there a bound $B(p)$ such that every finite $p$-group $G$ with a subgroup of exponent $p$ and index $p$ has a characteristic subgroup of exponent $p$ and index at most $B(p)$?",
+          "title": "Bounding the index of a characteristic subgroup of prime exponent",
+          "value": "How much can the index increase when one requires invariance under all automorphisms while preserving the exponent?"
+        },
+        "zh": {
+          "statement": "给定素数 $p$，能否找到仅依赖于 $p$ 的上界 $B(p)$，使下述结论对所有有限 $p$ 群 $G$ 成立？若 $G$ 有一个子群 $H$ 满足 $\\exp(H)=p$ 且 $[G:H]=p$，则 $G$ 有一个特征子群 $K$ 满足 $\\exp(K)=p$ 且 $[G:K]\\le B(p)$。",
+          "title": "有限 p 群中幂指数为 p 的特征子群的指数上界",
+          "value": "在保持幂指数不变的前提下，若要求子群在所有自同构下都不变，其指数需要增大多少？"
+        }
+      }
+    }
+  }
 }
