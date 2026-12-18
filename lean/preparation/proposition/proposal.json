@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "p-group",
+      "id": "prime",
+      "lean_fragment": "∀ p : ℕ, p.Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "finite p-group G",
+      "id": "finite",
+      "lean_fragment": "∀ (G : Type) [Group G] [Finite G], IsPGroup p G",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "subgroup of exponent p and of index p",
+      "id": "input",
+      "lean_fragment": "∃ H : Subgroup G, Monoid.exponent H = p ∧ H.index = p",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "characteristic subgroup of exponent p",
+      "id": "characteristic",
+      "lean_fragment": "∃ K : Subgroup G, K.Characteristic ∧ Monoid.exponent K = p",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "index bounded in\nterms of p",
+      "id": "bound",
+      "lean_fragment": "∀ p : ℕ, p.Prime → ∃ B : ℕ,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "index bounded",
+      "id": "index",
+      "lean_fragment": "K.index ≤ B",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-52301d20f2f5f24aaca40095e6af9cb12af6a635",
+  "reading": {
+    "en": {
+      "contribution": "How much can the index increase when one requires invariance under all automorphisms while preserving the exponent?",
+      "credit": "E. I. Khukhro posed Problem 17.118 in the Kourovka Notebook. The catalog entry is provided by Bespoke Labs.",
+      "motivation": "An automorphism can move a subgroup of index p. Can one find a subgroup fixed by all automorphisms without losing control of the exponent or the index?",
+      "statement": "For each prime $p$, is there a bound $B(p)$ such that every finite $p$-group $G$ with a subgroup of exponent $p$ and index $p$ has a characteristic subgroup of exponent $p$ and index at most $B(p)$?",
+      "title": "Bounding the index of a characteristic subgroup of prime exponent"
+    },
+    "zh": {
+      "contribution": "在保持幂指数不变的前提下，若要求子群在所有自同构下都不变，其指数需要增大多少？",
+      "credit": "E. I. Khukhro 在《考罗夫卡笔记》中提出第 17.118 题。单题目录由 Bespoke Labs 提供。",
+      "motivation": "自同构可能把一个指数为 p 的子群移到别处。如果要求子群在所有自同构下都保持不变，还能同时控制它的指数和幂指数吗？",
+      "statement": "给定素数 $p$，能否找到仅依赖于 $p$ 的上界 $B(p)$，使下述结论对所有有限 $p$ 群 $G$ 成立？若 $G$ 有一个子群 $H$ 满足 $\\exp(H)=p$ 且 $[G:H]=p$，则 $G$ 有一个特征子群 $K$ 满足 $\\exp(K)=p$ 且 $[G:K]\\le B(p)$。",
+      "title": "有限 p 群中幂指数为 p 的特征子群的指数上界"
+    }
+  },
+  "repository": "lean4human/L4H-20261218-052553-C4E3-CharacteristicPrimeExponentIndexBound",
+  "review_scope": {
+    "boundary_cases": "The trivial subgroup has exponent one and cannot serve as either witness. The whole group may serve as K when its exponent is p. The prime two is included. The subgroup K need not be contained in H.",
+    "correspondence": {
+      "conclusion": "For each prime $p$, is there a bound $B(p)$ such that every finite $p$-group $G$ with a subgroup of exponent $p$ and index $p$ has a characteristic subgroup of exponent $p$ and index at most $B(p)$?",
+      "correspondence": "One subgroup must meet both input conditions. The conclusion uses one subgroup satisfying all three output conditions. Equality of the exponent to p excludes the trivial subgroup.",
+      "definitions": "Subgroup.index counts cosets in the ambient group. Monoid.exponent is evaluated on each subgroup with its inherited group structure. Characteristic means invariant under every automorphism of G.",
+      "hypotheses": "The exponent of each specified subgroup is exactly $p$. The first subgroup has index $p$ in $G$. The second must be invariant under every automorphism of $G$. Its index bound may depend only on $p$.",
+      "reviewer": "site-review-657Zd3AbDuPwxtRl4oJy1Xav-0vsrqxKy6OC79vatSI",
+      "scope": "Every finite group is isomorphic to a group in Type. The bound B is a natural number chosen after the prime and before G. No uniform bound across different primes is required.",
+      "source_statement": "Suppose that a finite p-group G has a subgroup of exponent p and of index p.\nMust G also have a characteristic subgroup of exponent p and of index bounded in\nterms of p?"
+    },
+    "dependencies": "Mathlib IsPGroup, Monoid.exponent, Subgroup.index and Subgroup.Characteristic.",
+    "domains": "All primes and all finite p-groups. Both subgroups lie in the same group G.",
+    "nonvacuity": "For each prime p the elementary abelian group of order p squared has a subgroup of order p. That subgroup has index and exponent p.",
+    "preparer": "site-publication-52301d20f2f5f24aaca40095e6af9cb12af6a635",
+    "reviewer": "site-review-657Zd3AbDuPwxtRl4oJy1Xav-0vsrqxKy6OC79vatSI",
+    "source_sha256": "d88e5c5b032d15d76265ab16cb8bfe07e9cf97aa1447b3171998d253d4d6c8e5",
+    "target_digest": "c627851dfc84cd272583a137dce2b9550a7a6822d3f7747a72e5cfd32078bb71"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "E. I. Khukhro"
+    ],
+    "locator": "ConjectureBench, kourovka-main-17-118, statement.text, lines 1 to 3 before the signature",
+    "path": "README.md",
+    "prior_credit": "E. I. Khukhro posed Problem 17.118 in the Kourovka Notebook. The catalog entry is provided by Bespoke Labs.",
+    "revision": "52301d20f2f5f24aaca40095e6af9cb12af6a635",
+    "sha256": "d88e5c5b032d15d76265ab16cb8bfe07e9cf97aa1447b3171998d253d4d6c8e5"
+  },
+  "source_digest": "d88e5c5b032d15d76265ab16cb8bfe07e9cf97aa1447b3171998d253d4d6c8e5",
+  "sources": {
+    "README.md": {
+      "sha256": "d88e5c5b032d15d76265ab16cb8bfe07e9cf97aa1447b3171998d253d4d6c8e5"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.GroupTheory.PGroup\nimport Mathlib.GroupTheory.Exponent\nimport Mathlib.GroupTheory.Index\n\ndef wishpool_target_prop : Prop :=\n  ∀ p : ℕ, p.Prime → ∃ B : ℕ,\n    ∀ (G : Type) [Group G] [Finite G], IsPGroup p G →\n      (∃ H : Subgroup G, Monoid.exponent H = p ∧ H.index = p) →\n      ∃ K : Subgroup G, K.Characteristic ∧ Monoid.exponent K = p ∧ K.index ≤ B",
+    "state": "preparing",
+    "target_digest": "c627851dfc84cd272583a137dce2b9550a7a6822d3f7747a72e5cfd32078bb71"
+  },
+  "target_id": "proposition"
+}
