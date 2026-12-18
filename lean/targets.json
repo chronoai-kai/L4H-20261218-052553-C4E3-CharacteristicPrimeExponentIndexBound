@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "c627851dfc84cd272583a137dce2b9550a7a6822d3f7747a72e5cfd32078bb71",
-      "source": {
-        "revision": "52301d20f2f5f24aaca40095e6af9cb12af6a635",
-        "path": "README.md",
-        "sha256": "d88e5c5b032d15d76265ab16cb8bfe07e9cf97aa1447b3171998d253d4d6c8e5",
-        "authors": [
-          "E. I. Khukhro"
-        ],
-        "locator": "ConjectureBench, kourovka-main-17-118, statement.text, lines 1 to 3 before the signature",
-        "prior_credit": "E. I. Khukhro posed Problem 17.118 in the Kourovka Notebook. The catalog entry is provided by Bespoke Labs."
-      },
       "reading": {
         "en": {
           "statement": "For each prime $p$, is there a bound $B(p)$ such that every finite $p$-group $G$ with a subgroup of exponent $p$ and index $p$ has a characteristic subgroup of exponent $p$ and index at most $B(p)$?",
@@ -35,7 +23,43 @@
           "title": "有限 p 群中幂指数为 p 的特征子群的指数上界",
           "value": "在保持幂指数不变的前提下，若要求子群在所有自同构下都不变，其指数需要增大多少？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The trivial subgroup has exponent one and cannot serve as either witness. The whole group may serve as K when its exponent is p. The prime two is included. The subgroup K need not be contained in H.",
+        "correspondence": {
+          "conclusion": "For each prime $p$, is there a bound $B(p)$ such that every finite $p$-group $G$ with a subgroup of exponent $p$ and index $p$ has a characteristic subgroup of exponent $p$ and index at most $B(p)$?",
+          "correspondence": "One subgroup must meet both input conditions. The conclusion uses one subgroup satisfying all three output conditions. Equality of the exponent to p excludes the trivial subgroup.",
+          "definitions": "Subgroup.index counts cosets in the ambient group. Monoid.exponent is evaluated on each subgroup with its inherited group structure. Characteristic means invariant under every automorphism of G.",
+          "hypotheses": "The exponent of each specified subgroup is exactly $p$. The first subgroup has index $p$ in $G$. The second must be invariant under every automorphism of $G$. Its index bound may depend only on $p$.",
+          "reviewer": "site-review-657Zd3AbDuPwxtRl4oJy1Xav-0vsrqxKy6OC79vatSI",
+          "scope": "Every finite group is isomorphic to a group in Type. The bound B is a natural number chosen after the prime and before G. No uniform bound across different primes is required.",
+          "source_statement": "Suppose that a finite p-group G has a subgroup of exponent p and of index p.\nMust G also have a characteristic subgroup of exponent p and of index bounded in\nterms of p?"
+        },
+        "dependencies": "Mathlib IsPGroup, Monoid.exponent, Subgroup.index and Subgroup.Characteristic.",
+        "domains": "All primes and all finite p-groups. Both subgroups lie in the same group G.",
+        "evidence": {
+          "audit_sha256": "e9fcbce186b6393158df90be8fda4b7b79c83b519e03d880ad57a2e2d41bbfba",
+          "owner_pull_request": 1,
+          "proposal_sha256": "519ab7a6f0fb8a1a805f7e1a4ba9868bf109ace28c4600e29f27cb7260189d88"
+        },
+        "nonvacuity": "For each prime p the elementary abelian group of order p squared has a subgroup of order p. That subgroup has index and exponent p.",
+        "preparer": "site-publication-52301d20f2f5f24aaca40095e6af9cb12af6a635",
+        "reviewer": "site-review-657Zd3AbDuPwxtRl4oJy1Xav-0vsrqxKy6OC79vatSI",
+        "source_sha256": "d88e5c5b032d15d76265ab16cb8bfe07e9cf97aa1447b3171998d253d4d6c8e5",
+        "target_digest": "c627851dfc84cd272583a137dce2b9550a7a6822d3f7747a72e5cfd32078bb71"
+      },
+      "source": {
+        "authors": [
+          "E. I. Khukhro"
+        ],
+        "locator": "ConjectureBench, kourovka-main-17-118, statement.text, lines 1 to 3 before the signature",
+        "path": "README.md",
+        "prior_credit": "E. I. Khukhro posed Problem 17.118 in the Kourovka Notebook. The catalog entry is provided by Bespoke Labs.",
+        "revision": "52301d20f2f5f24aaca40095e6af9cb12af6a635",
+        "sha256": "d88e5c5b032d15d76265ab16cb8bfe07e9cf97aa1447b3171998d253d4d6c8e5"
+      },
+      "state": "ready",
+      "target_digest": "c627851dfc84cd272583a137dce2b9550a7a6822d3f7747a72e5cfd32078bb71"
     }
   }
 }
